@@ -9,8 +9,8 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I’m currently working remotely with **[Innoscripta SE](https://www.innoscripta.com/en)** on internal mobile apps (Time Tracking & Live Chat).
-- 🌱 Currently learning **DevOps**, CI/CD pipelines, and performance monitoring.
+Senior Software Engineer based in Lisbon, Portugal, with eight years of experience building mobile apps and backend services. My work spans Flutter, Python APIs and integrations. I built [BugSight](https://bugsight.io/docs), an AI-assisted pull-request review product, and [PertoApp](https://www.set-science.com/a/ef86a681-e451-4d1f-8d12-7c1948a575ac), a Moodle-grounded assistant described in a conference paper I first-authored.
+
 - 💬 Ask me about **Flutter**, **Dart**, **Firebase**, **RESTful APIs**, **GraphQL**, and **real-time apps**.
 - 📫 Reach me at: **refaattaha2020@gmail.com**
 
